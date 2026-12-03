@@ -1,7 +1,7 @@
 Summary:	Quicklauncher plugin for the Xfce panel
 Name:		xfce4-quicklauncher-plugin
 Version:	1.9.4
-Release:	17
+Release:	18
 License:	GPLv2+
 Group:		Graphical desktop/Xfce
 URL:		https://goodies.xfce.org/projects/panel-plugins/xfce4-quicklauncher-plugin
